@@ -9,7 +9,7 @@ on:
 jobs:
   build-demo:
     name: Build demo app
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-parity
     steps:
       - uses: actions/checkout@v4
 
@@ -29,7 +29,7 @@ jobs:
 
   build-spm:
     name: Build Swift Package
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-parity
     steps:
       - uses: actions/checkout@v4
 
